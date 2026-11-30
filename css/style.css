@@ -11,8 +11,35 @@
 }
 header{
     border-bottom: 1px dotted #bbbbbb;
-    width: 25rem;
+    /* width: 25rem; */
     margin-bottom: 4rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 50px;
+    align-items: center;
+}
+
+.goals{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+
+}
+
+.goals_pic, .goals_text{
+    /* width: 50%; */
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border: 2px solid blue;
+
+}
+.goals_pic img{
+    max-width: 100%;
 }
 
 section{
@@ -33,3 +60,23 @@ header{
     background-color: white;
 
 }
+
+.food_pic{
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border: 2px solid blue;
+ 
+}
+
+.foods{
+        display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+
+
+}
+
