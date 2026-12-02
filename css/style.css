@@ -38,7 +38,7 @@ header{
     border: 2px solid blue;
 
 }
-.goals_pic img{
+.goals_pic img, .food_pic img{
     max-width: 100%;
 }
 
@@ -61,7 +61,7 @@ header{
 
 }
 
-.food_pic{
+.food_pic, .food_list{
     flex: 1;
     padding: 10px;
     display: flex;
@@ -73,10 +73,9 @@ header{
 }
 
 .foods{
-        display: flex;
+    display: flex;
     flex-direction: row;
-    border: 2px solid black;
-
-
+    border: 2px solid blue;
+    
 }
 
